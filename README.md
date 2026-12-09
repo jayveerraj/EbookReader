@@ -8,7 +8,7 @@ A simple eBook reader for Android. It only shows EPUB books; it doesn't edit the
 - Chapters scroll from top to bottom, with buttons for the previous and next chapter
 - Tap the page to hide the bars and read full screen
 - Table of contents: tap an entry to jump to it, or tap the chapter number at the bottom
-- Text size (A− / A+), Light, Sepia and Dark themes, and line spacing, remembered between sessions
+- Text size (A− / A+), Light, Paper, Sepia and Dark themes, and line spacing, remembered between sessions. Paper is a warm off-white, low-glare page
 - Links inside the book work; links to websites do nothing
 - Recent books with title, author and chapter, each reopening where you left off
 

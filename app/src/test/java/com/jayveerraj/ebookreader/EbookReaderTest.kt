@@ -217,3 +217,14 @@ class RecentBooksTest {
         assertTrue(withNew.none { it.uri == "content://a/${RecentBooks.MAX}" })
     }
 }
+
+class ReaderCssTest {
+    @Test
+    fun paperUsesWarmColoursAndSoftensImages() {
+        val paper = readerCss(ReaderSettings(theme = ReaderTheme.Paper), 56, 48)
+        assertTrue("#F6F1E7" in paper)
+        assertTrue("#2E2A24" in paper)
+        assertTrue("filter:" in paper)
+        assertFalse("filter:" in readerCss(ReaderSettings(), 56, 48))
+    }
+}
