@@ -1,0 +1,34 @@
+A simple eBook reader for Android. It only shows EPUB books; it doesn't edit them.
+
+<b>Features</b>
+<ul>
+<li>Opens EPUB 2 and EPUB 3 books from the phone with the <b>Open book</b> button, or from other apps with <b>Open with</b> or <b>Share</b></li>
+<li>Chapters scroll from top to bottom, with buttons for the previous and next chapter</li>
+<li>Tap the page to hide the bars and read full screen</li>
+<li>Table of contents: tap an entry to jump to it, or tap the chapter number at the bottom</li>
+<li>Text size (A− / A+), Light, Paper, Sepia and Dark themes, and line spacing, remembered between sessions. Paper is a warm off-white, low-glare page</li>
+<li>Links inside the book work; links to websites do nothing</li>
+<li>Recent books with title, author and chapter, each reopening where you left off</li>
+</ul>
+
+<b>Privacy</b>
+No ads, no analytics, no tracking and no logging.
+<ul>
+<li>The app has <b>no internet permission</b>, so it can't send anything anywhere. The build removes that permission even if a library asks for it.</li>
+<li>Books are shown in Android's built-in WebView with JavaScript, file access and Safe Browsing turned off. Every file is served from inside the book; any other address gets an empty answer. WebView usage statistics are turned off too.</li>
+<li>No third-party EPUB library is used. Books are read with Java's built-in zip support and Android's XML parser, with limits against damaged or malicious files.</li>
+<li>The app only reads the books you open. It doesn't ask for storage permission.</li>
+<li>The recent books list, reading positions and settings are stored only in the app's own storage. Remove a book with ✕, or use <b>Clear recent books</b>. Removing a book also gives up the app's access to it.</li>
+<li>Android backup and device-to-device transfer are turned off.</li>
+<li>If a book can't be read directly, the app makes a temporary private copy, deleted when the book is closed (or the next time the app starts).</li>
+<li>Only content:// links are accepted from other apps, never direct file paths.</li>
+</ul>
+
+<b>Limitations</b>
+<ul>
+<li>Only EPUB. MOBI, AZW, FB2 and PDF aren't supported.</li>
+<li>Books with DRM (for example Adobe DRM from shops and libraries) can't be opened.</li>
+<li>Books are shown as scrolling chapters. Fixed-layout books (comics, picture books) may not look right.</li>
+<li>Books that need JavaScript, audio or video won't fully work.</li>
+<li>Books opened with <b>Open with</b> or <b>Share</b> only appear under Recent when the sending app allows lasting access. Books picked with <b>Open book</b> always do.</li>
+</ul>
