@@ -4,6 +4,7 @@
     <string name="empty_title">No book open</string>
     <string name="empty_text">Open an EPUB book from your phone, or use \"Open with\" in your file manager.</string>
     <string name="recent">Recent</string>
+    <string name="continue_reading">Continue reading</string>
     <string name="chapter_n">Chapter %1$d</string>
     <string name="remove">Remove</string>
     <string name="clear_recent">Clear recent books</string>
